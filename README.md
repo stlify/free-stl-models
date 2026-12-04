@@ -21,6 +21,10 @@ Every file is a **solid, watertight mesh**, scaled to **80 mm** tall and standin
 | **Handbag** · [page](https://stlify.ai/free-stl/handbag?utm_source=github) | <img src="images/handbag-photo.jpg" width="160" alt="Handbag photo"> | <img src="images/handbag-3d.jpg" width="160" alt="Handbag 3D model"> | [ZIP (STL)](models/handbag-80mm-stl.zip) |
 | **Backpack** · [page](https://stlify.ai/free-stl/backpack?utm_source=github) | <img src="images/backpack-photo.jpg" width="160" alt="Backpack photo"> | <img src="images/backpack-3d.jpg" width="160" alt="Backpack 3D model"> | [ZIP (STL)](models/backpack-80mm-stl.zip) |
 
+## STL mesh check worksheet
+
+Use the [STL mesh check kit](stl-check-kit/README.md) to compare open and closed meshes before slicing. The worksheet includes three small STL files and their expected measurements.
+
 ## Print settings that worked
 
 - Layer height 0.2 mm, 2–3 walls, 10–15% infill.
