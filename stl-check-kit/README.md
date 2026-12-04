@@ -5,7 +5,7 @@ Use these three small files to check an STL before slicing. Allow about five min
 ## Exercise
 
 1. Download the three files below. On GitHub, open each file and choose **Download raw file**.
-2. On a phone or computer, open one file at a time in the free [Stlify STL Viewer](https://stlify.ai/stl-viewer). Use the file picker and record the size and open-edge count. Rotate each model to look for a missing surface.
+2. On a phone or computer, open one file at a time in the free [Stlify STL Viewer](https://stlify.ai/stl-viewer?utm_source=github&utm_medium=referral&utm_campaign=free_stl_repository&utm_content=mesh_worksheet_viewer). Use the file picker and record the size and open-edge count. Rotate each model to look for a missing surface.
 3. Compare your notes with the expected results. If you have a slicer, open the same files, inspect the layer preview and note any repair it offers or performs. You can complete this exercise without a printer.
 
 ## Expected results
