@@ -44,6 +44,12 @@ For a dimensioned CAD example, [download the two-hole plate and its editable Ope
 
 [Upload your own photo](https://stlify.ai/create?utm_source=github&utm_medium=referral&utm_campaign=free_stl_repository&utm_content=custom_model) to create a model of a pet, person, car or toy. Preview it in 3D, set its height in millimetres, and export STL, OBJ or GLB. A first custom model with creation and download starts at US$1.99. [Browse more free files](https://stlify.ai/free-stl?utm_source=github).
 
+## More free STL files, browser tools & MCP server
+
+- **85+ free print-ready STL models** (pets, Christmas ornaments, planters, toys, home items): [stlify.ai/free-stl](https://stlify.ai/free-stl?utm_source=github&utm_medium=referral&utm_campaign=free_stl_repository)
+- **Free Lithophane Maker** (flat or 120° curved photo lithophanes, runs in your browser): [stlify.ai/lithophane-maker](https://stlify.ai/lithophane-maker?utm_source=github&utm_medium=referral&utm_campaign=free_stl_repository)
+- **Claude & ChatGPT 3D Printing MCP Server** (`https://stlify.ai/api/mcp`): [stlify/stlify-mcp](https://github.com/stlify/stlify-mcp) · [Setup guide](https://stlify.ai/3d-printing-mcp?utm_source=github&utm_medium=referral&utm_campaign=free_stl_repository)
+
 ## License
 
 The models and images in this repository are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may print, share and remix them for non-commercial use, with credit to **Stlify AI (stlify.ai)**. For commercial use, make your own model at [stlify.ai](https://stlify.ai); models you make there from photos you have the rights to are yours to sell.
