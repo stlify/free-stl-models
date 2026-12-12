@@ -31,6 +31,8 @@ The 80 mm download is a figurine without a hanging loop. The [Corgi print notes]
 
 Use the [STL mesh check kit](stl-check-kit/README.md) to compare open and closed meshes before slicing. The worksheet includes three small STL files and their expected measurements.
 
+For a dimensioned CAD example, [download the two-hole plate and its editable OpenSCAD source](cad-examples/two-hole-plate). The example includes the hole sizes and spacing to check in your slicer.
+
 ## Print settings that worked
 
 - Layer height 0.2 mm, 2–3 walls, 10–15% infill.
