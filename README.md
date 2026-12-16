@@ -33,6 +33,18 @@ Use the [STL mesh check kit](stl-check-kit/README.md) to compare open and closed
 
 For a dimensioned CAD example, [download the two-hole plate and its editable OpenSCAD source](cad-examples/two-hole-plate). The example includes the hole sizes and spacing to check in your slicer.
 
+## Scale three pets to the same height
+
+The filenames round the height to 80 mm. To line up these three figurines on a shelf, open each free STL at 100% in its original orientation. Lock the axes together and set Z to 60 mm. If your slicer uses percentages, use the values below.
+
+| Download | Measured Z at 100% | Uniform scale for 60 mm |
+| --- | ---: | ---: |
+| Corgi dog | 80.3786 mm | 74.65% |
+| Bunny rabbit | 80.2614 mm | 74.76% |
+| Kitten | 79.7607 mm | 75.23% |
+
+We measured the meshes in the three ZIP files. Physical prints may vary. For another size, [open Stlify’s free scale calculator with the Corgi height filled in](https://stlify.ai/3d-print-scale-calculator?utm_source=github&utm_medium=referral&utm_campaign=free_stl_repository&utm_content=corgi_scale_60mm#corgi-dog) and change the desired height. For the rabbit or kitten, replace the starting height first.
+
 ## Print settings that worked
 
 - Layer height 0.2 mm, 2–3 walls, 10–15% infill.
