@@ -23,6 +23,10 @@ The ten display models below are closed meshes scaled to a nominal **80 mm**. Do
 | **Handbag** · [3D preview and resize](https://stlify.ai/free-stl/handbag?utm_source=github&utm_medium=referral&utm_campaign=free_stl_repository&utm_content=handbag_preview) | <img src="images/handbag-photo.jpg" width="160" alt="Handbag photo"> | <img src="images/handbag-3d.jpg" width="160" alt="Handbag 3D model"> | [Download ZIP](https://github.com/stlify/free-stl-models/raw/refs/heads/main/models/handbag-80mm-stl.zip) |
 | **Backpack** · [3D preview and resize](https://stlify.ai/free-stl/backpack?utm_source=github&utm_medium=referral&utm_campaign=free_stl_repository&utm_content=backpack_preview) | <img src="images/backpack-photo.jpg" width="160" alt="Backpack photo"> | <img src="images/backpack-3d.jpg" width="160" alt="Backpack 3D model"> | [Download ZIP](https://github.com/stlify/free-stl-models/raw/refs/heads/main/models/backpack-80mm-stl.zip) |
 
+## Fit the sneaker on a 180 mm bed
+
+The sneaker measures 186.85 mm from end to end. A 45° turn around Z brings its footprint down to 147.31 × 146.51 mm at full scale. [See the two layouts and run the measurement on the original STL](bed-fit/README.md).
+
 ## Corgi print reference
 
 The 80 mm download is a figurine without a hanging loop. The [Corgi print notes](https://stlify.ai/free-stl/corgi-dog?utm_source=github&utm_medium=referral&utm_campaign=free_stl_repository&utm_content=corgi_print_notes#corgi-print-notes) show earlier physical prints of a separate 50 mm ornament with a loop. The [Hackaday slicer log](https://hackaday.io/project/207517-pet-ornaments-from-one-photo-ai-to-real-print/log/253636-digital-slicing-check-for-the-archived-pet-ornaments) records a later digital toolpath check of the archived ornament geometry.
